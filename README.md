@@ -92,7 +92,7 @@ The same code is deployed to two places:
 
 ## Project structure
 
-```
+```text
 messages/                 interface text (en.json, fr.json)
 public/
   visuals/                butterfly wings and liquid-glass wave images
