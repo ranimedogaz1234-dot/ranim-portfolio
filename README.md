@@ -49,7 +49,7 @@ Screenshots come from each project's repository or from running the real applica
 
 ## Getting started
 
-**Requirements:** Node.js 20 or later and npm.
+**Requirements:** Node.js 20.9 or later (the minimum for Next.js 16) and npm.
 
 ```bash
 git clone https://github.com/ranimedogaz1234-dot/ranim-portfolio.git
