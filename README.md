@@ -41,10 +41,10 @@ Screenshots come from each project's repository or from running the real applica
 
 | Area | Tools |
 |---|---|
-| Framework | Next.js 16 (App Router), React 19, TypeScript (strict) |
+| Framework | Next.js 16 (App Router), React 19, TypeScript 5.9 (strict) |
 | Styling | Tailwind CSS 4 with custom CSS |
-| 3D and animation | Three.js, React Three Fiber, GSAP with ScrollTrigger, Motion |
-| Internationalisation | next-intl (English and French) |
+| 3D and animation | Three.js r180, React Three Fiber 9, GSAP 3 with ScrollTrigger, Motion 12 |
+| Internationalisation | next-intl 4 (English and French) |
 | Images | next/image with AVIF and WebP |
 
 ## Getting started
