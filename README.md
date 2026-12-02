@@ -93,6 +93,7 @@ The same code is deployed to two places:
 ## Project structure
 
 ```text
+.github/workflows/        pages.yml (GitHub Pages build and deploy)
 messages/                 interface text (en.json, fr.json)
 public/
   visuals/                butterfly wings and liquid-glass wave images
@@ -100,6 +101,7 @@ public/
   profile/                portrait
   cv/                     downloadable CV (PDF)
   icons/                  self-hosted technology logos
+scripts/                  GitHub Pages build, i18n key check, visual asset tools
 src/
   app/                    routes, global styles (globals.css) and phone layout (mobile.css)
   components/
@@ -109,6 +111,7 @@ src/
     nav/ theme/ ui/       navigation, theme and language controls, shared UI
   content/                profile, skills, projects, experience (all site content)
   i18n/                   locale routing and messages loading
+  lib/                    helpers, including asset() for the Pages base path
   proxy.ts                locale redirects
 ```
 
