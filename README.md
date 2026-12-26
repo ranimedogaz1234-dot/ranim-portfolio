@@ -93,7 +93,7 @@ The same code is deployed to two places:
 ## Project structure
 
 ```text
-.github/workflows/        pages.yml (GitHub Pages build and deploy)
+.github/workflows/        ci.yml (pull request checks), pages.yml (GitHub Pages build and deploy)
 messages/                 interface text (en.json, fr.json)
 public/
   visuals/                butterfly wings and liquid-glass wave images
