@@ -1,0 +1,23 @@
+# Weekly grouped updates. Major versions are ignored:
+# upgrade those by hand, or remove an `ignore` block to be offered them again.
+# `ignore` with `update-types` does not affect security updates.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      npm:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      actions:
+        update-types: [minor, patch]
